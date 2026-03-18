@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "skills": {
+    "ai-image-generation": {
+      "source": "inferen-sh/skills",
+      "sourceType": "github",
+      "computedHash": "9ee6d37669b89f87bb0b1e1f89bf06cca35d69d461786a3fb847b07c4f2c8375"
+    },
+    "flux-image": {
+      "source": "inference-sh/skills",
+      "sourceType": "github",
+      "computedHash": "3ceca583547c36999a9e52e3c9c193c5a5d4c1a9b9baa780dd5fa3de844aec12"
+    },
+    "scroll-experience": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "computedHash": "ebbffa1536b34bc79ad614d990db93c5f3a8aa43537ce051e527f2a96fc6aee2"
+    }
+  }
+}
